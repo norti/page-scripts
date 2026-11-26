@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name         prohardver.hu fórum fix 2026
-@version      20260906.0800
+@version      20261126.1100
 @namespace    norti
 @author       norti - https://bsky.app/profile/norti79.bsky.social
 @description  prohardver.hu téma fix 2026
@@ -22,5 +22,52 @@
 
   .message-head-infos .message-time {
     font-style: italic !important;
+  }
+
+  /* Double #left and #right sidebars on #page-forum without altering #center or header/footer */
+  @media only screen and (min-width: 992px) and (max-width: 1199.98px) {
+    #page-forum #middle > .container {
+      max-width: 1360px !important;
+    }
+    #page-forum #middle > .container > .row {
+      flex-wrap: nowrap !important;
+    }
+    #page-forum #left,
+    #page-forum #right {
+      flex: 1 1 0 !important;
+      min-width: 0 !important;
+      width: 390px !important;
+      max-width: 390px !important;
+    }
+    body.page #page-forum #left,
+    body.page #page-forum #right {
+      max-width: 385px !important;
+    }
+    #page-forum #center {
+      flex: 0 0 580px !important;
+    }
+  }
+
+  @media only screen and (min-width: 1200px) {
+    #page-forum #middle > .container {
+      max-width: 1630px !important;
+    }
+    #page-forum #middle > .container > .row {
+      flex-wrap: nowrap !important;
+    }
+    #page-forum #left,
+    #page-forum #right {
+      flex: 1 1 0 !important;
+      min-width: 0 !important;
+      width: 460px !important;
+      max-width: 460px !important;
+    }
+    body.page #page-forum #left,
+    body.page #page-forum #right {
+      max-width: 455px !important;
+    }
+    #page-forum #center {
+      flex: 0 0 710px !important;
+    }
   }
 }
